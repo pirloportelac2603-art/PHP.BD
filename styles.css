@@ -1,0 +1,51 @@
+table {
+    border: 2px solid black;
+    width: 30%;
+}
+
+th,
+td {
+    border: 1px solid black;
+    text-align: center;
+}
+
+th{
+    background-color: gray;
+}
+
+.delete {
+    background-color: red;
+    border-radius: 5px;
+    padding: 5px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.delete:hover {
+    background-color: darkred;
+}
+
+.delete a {
+    text-decoration: none;
+    color: white;
+}
+
+.btn {
+    background-color: green;
+    border-radius: 5px;
+    padding: 5px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: darkgreen;
+}
+
+.input {
+    border-radius: 5px;
+    text-decoration: none;
+}
